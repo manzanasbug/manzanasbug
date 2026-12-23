@@ -9,7 +9,7 @@
 <img src="https://files.catbox.moe/l76kap.jpg" width="100%">
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=sealhead&color=d78756&label=frends+:3"
+<img src="https://komarev.com/ghpvc/?username=manzanasbug&color=d78756&label=frends+:3"
 </p>
 
 <div align="center">
