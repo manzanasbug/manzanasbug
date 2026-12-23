@@ -6,7 +6,7 @@
 
 
 <P align="center">
-<img src="https://files.catbox.moe/uzdz2e.jpg" width="100%">
+<img src="https://files.catbox.moe/l76kap.jpg" width="100%">
 
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=sealhead&color=d78756&label=frends+:3"
