@@ -9,7 +9,7 @@
 <img src="https://files.catbox.moe/l76kap.jpg" width="100%">
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=manzanasbug&color=d78756&label=frends+:3"
+<img src="https://komarev.com/ghpvc/?username=manzanasbug&color=d78756&label=frends+:꣓"
 </p>
 
 <div align="center">
@@ -21,18 +21,21 @@
  
  english is not my first language, so expect grammar mistakes !
  
- pls sign ata  pelae pls pls pls ols pls 
+ pls sign ata  pelae pls pls pls ols pls p
 </div>
 
  <br>
 
  <p align="center">
   <a href="https://sealhead.straw.page">straw</a>
-  𖤝
+  ⭑
   <a href="https://manzanaboo.atabook.org">ata</a>
-  𖤝
+  ⭑
   <a href="https://en.pronouns.page/@sealhead">pronouns</a>
 </p>
 
 <p align="center">
 <img src="https://files.catbox.moe/vvvoo5.gif" width="40">
+ 
+<div align="center">
+ ⋆. 𐂂
