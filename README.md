@@ -13,13 +13,15 @@
 </p>
 
 <div align="center">
-ᨒ  c+h and interactions is always welcome, mostly offtab ! ᵔᴗᵔ 
+ᨒ  c+h and interactions is always welcome, im mostly offtab ! ᵔᴗᵔ 
  
  i also dont mind being friend wink wink 
  
  please do not roleplay w me
  
  english is not my first language, so expect grammar mistakes !
+
+i may not answer on dms if you send crown emoji but only because i have poor social skills sory
  
  pls sign ata  pelae pls pls pls ols pls p
 </div>
