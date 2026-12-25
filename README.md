@@ -23,10 +23,9 @@
 
 i may not answer on dms if you send crown emoji but only because i have poor social skills sory
  
- pls sign ata  pelae pls pls pls ols pls p
+ sign ata mayeb please
 </div>
 
- <br>
 
  <p align="center">
   <a href="https://sealhead.straw.page">straw</a>
@@ -38,6 +37,6 @@ i may not answer on dms if you send crown emoji but only because i have poor soc
 
 <p align="center">
 <img src="https://files.catbox.moe/vvvoo5.gif" width="40">
- 
+
 <div align="center">
- ⋆. 𐂂
+ ⛄︎
